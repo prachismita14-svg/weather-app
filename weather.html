@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Check the weather</h1>
+
+    <form class="search" id="search-form">
+      <input id="city-input" type="text" placeholder="Enter a city, e.g. Bhubaneswar"
+             aria-label="City name" autocomplete="off" required>
+      <button id="search-btn" type="submit">Search</button>
+    </form>
+
+    <p class="status" id="status" role="status">Type a city name to see its current weather.</p>
+
+    <section class="result" id="result" hidden>
+      <p class="place" id="place"></p>
+      <img class="icon" id="icon" alt="">
+      <p class="temp" id="temp"></p>
+      <p class="condition" id="condition"></p>
+      <dl class="details">
+        <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+        <div><dt>Feels like</dt><dd id="feels"></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="script1.js"></script>
+</body>
+</html>
